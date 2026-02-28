@@ -1,10 +1,16 @@
 # hn-retro
 
+> Version 1.0
+
 A minimal, retro-styled [Eleventy](https://www.11ty.dev/) theme featuring clean typography, SASS styling, and syntax highlighting. Perfect for developers who want a fast, no-nonsense blog with a nostalgic aesthetic.
 
-[**DEMO**](https://hn-retro.netlify.app/)
+[**Live Demo**](https://hn-retro.netlify.app/)
 
-## ✨ Features
+## Screenshot
+
+![hn-retro screenshot](screenshot.png)
+
+## Features
 
 - **Minimal & Fast** - Clean, lightweight design focused on content
 - **Retro Aesthetic** - Nostalgic design with pixel-perfect fonts and classic styling
@@ -15,37 +21,23 @@ A minimal, retro-styled [Eleventy](https://www.11ty.dev/) theme featuring clean 
 - **Liquid Templating** - Powerful and flexible template engine
 - **Zero JavaScript** - Pure HTML and CSS (except for syntax highlighting)
 
-## 🚀 Quick Start
+## Requirements
 
-### Prerequisites
-
-- [Node.js](https://nodejs.org/) (v14 or higher)
+- [Node.js](https://nodejs.org/) v14 or higher
 - npm (comes with Node.js)
 
-### Installation
+## Quick Start
 
-1. **Clone or download this repository:**
-   ```bash
-   git clone https://github.com/heiswayi/hn-retro.git
-   cd hn-retro
-   ```
+```bash
+git clone https://github.com/heiswayi/hn-retro.git
+cd hn-retro
+npm install
+npm start
+```
 
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+Open your browser at `http://localhost:8080`.
 
-3. **Start the development server:**
-   ```bash
-   npm start
-   ```
-
-4. **Open your browser:**
-   Navigate to `http://localhost:8080`
-
-### Building for Production
-
-To build the static site for deployment:
+### Build for Production
 
 ```bash
 npm run build
@@ -53,7 +45,7 @@ npm run build
 
 The generated site will be in the `dist` directory.
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 hn-retro/
@@ -80,16 +72,18 @@ hn-retro/
 └── README.md               # This file
 ```
 
-## ✍️ Writing Content
+## Writing Content
 
 ### Creating a New Post
 
 1. Create a new markdown file in `src/writing/`:
+
    ```bash
    touch src/writing/my-new-post.md
    ```
 
 2. Add front matter and content:
+
    ```markdown
    ---
    title: My New Post
@@ -99,14 +93,11 @@ hn-retro/
    Your content here...
    ```
 
-3. The post will automatically:
-   - Use the `post` layout
-   - Appear in the writing index
-   - Support syntax highlighting for code blocks
+The post will automatically use the `post` layout, appear in the writing index, and support syntax highlighting.
 
 ### Syntax Highlighting
 
-Use fenced code blocks with language identifiers:
+Use fenced code blocks with a language identifier:
 
 ````markdown
 ```javascript
@@ -116,33 +107,33 @@ function hello() {
 ```
 ````
 
-Supported languages include JavaScript, Python, HTML, CSS, SCSS, Rust, and many more.
+Supported languages include JavaScript, Python, HTML, CSS, SCSS, Rust, and many more via PrismJS.
 
-## 🎨 Customization
+## Customization
 
-### Changing the Site Name
+### Site Name
 
 Edit `src/_data/global.json`:
+
 ```json
 {
     "sitename": "Your Site Name"
 }
 ```
 
-### Modifying Styles
+### Fonts
 
-All styles are in `src/assets/_scss/style.scss`. The theme uses SASS variables for easy customization:
+All styles are in `src/assets/_scss/style.scss`. Font variables:
 
 ```scss
-// Font Variables
 $font-body: "Space Mono", monospace;
 $font-code: "Space Mono", monospace;
 $font-title: 'Atari ST 8x16 System Font', sans-serif;
 ```
 
-### Changing Colors
+### Color Gradient
 
-The retro color gradient can be customized in the `.colorize` class:
+The retro color accent is defined in the `.colorize` class:
 
 ```scss
 .colorize {
@@ -155,27 +146,16 @@ The retro color gradient can be customized in the `.colorize` class:
 }
 ```
 
-## 📝 Configuration
+## Available Scripts
 
-### Eleventy Config
+| Command | Description |
+|---|---|
+| `npm start` | Start development server with live reload |
+| `npm run build` | Build for production |
+| `npm run 11ty:serve` | Run Eleventy dev server only |
+| `npm run sass:watch` | Watch and compile SASS only |
 
-The `eleventy.config.js` file includes:
-- Syntax highlighting plugin
-- SASS file watching
-- Asset passthrough copying
-- Liquid template engine configuration
-- Custom collections for blog posts
-
-### Available Scripts
-
-- `npm start` - Start development server with live reload
-- `npm run build` - Build for production
-- `npm run 11ty:serve` - Run Eleventy dev server only
-- `npm run sass:watch` - Watch and compile SASS only
-
-## 🌐 Deployment
-
-This theme generates static HTML files that can be deployed anywhere:
+## Deployment
 
 ### Netlify
 
@@ -196,31 +176,17 @@ This theme generates static HTML files that can be deployed anywhere:
 1. Build locally: `npm run build`
 2. Push the `dist` directory to your `gh-pages` branch
 
-## 🤝 Contributing
+## Contributing
 
-Contributions are welcome! Feel free to:
-- Report bugs
-- Suggest new features
-- Submit pull requests
+Contributions are welcome. Feel free to report bugs, suggest features, or submit pull requests.
 
-## 📄 License
+## License
 
-MIT License - feel free to use this theme for your own projects!
+[MIT License](LICENSE) — free to use for personal and commercial projects.
 
-## 🙏 Credits
+## Credits
 
 - Built with [Eleventy](https://www.11ty.dev/)
 - Syntax highlighting by [PrismJS](https://prismjs.com/)
 - Fonts: [Space Mono](https://fonts.google.com/specimen/Space+Mono) and Atari ST System Font
 - Created by [Heiswayi Nrird](https://github.com/heiswayi)
-
-## 💬 Support
-
-If you find this theme useful, please consider:
-- ⭐ Starring the repository
-- 🐛 Reporting issues
-- 📢 Sharing it with others
-
----
-
-**Happy blogging!** 🚀
